@@ -1,77 +1,72 @@
 ﻿# MiaoDong LiveSub (秒懂) — by Dark_GaGaGa 🦆
 
-**MiaoDong LiveSub** is a fast, lightweight Windows desktop app for real-time live stream transcription and English translation — designed to run **100% offline** on your own hardware with no required cloud account, Python install, or complicated setup.
+**Understand any livestream, video, game, or voice call the moment it is spoken.**
 
-- **Latest Release:** [Download Latest Windows Build](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest)
-- **Release Notes:** [CHANGELOG.md](CHANGELOG.md)
+*MiaoDong* (秒懂) means **"understand in a second."** **MiaoDong LiveSub** is a fast, lightweight Windows app that turns live **Chinese**, **Russian**, and **Vietnamese** audio into clean, readable **English subtitles** in real time — **100% offline** on your own PC, with no subscriptions, no API bills, and no complicated setup.
 
----
-
-## Key Features
-
-### Multi-Source Audio Capture & Live Monitor
-- **Capture All System Audio:** Listen to everything playing through your default Windows output device with no screen-share prompt.
-- **Single Desktop App Isolation:** Target a single running application directly so unrelated notifications, music, or calls stay out of your subtitles.
-- **Companion Chrome Extension (Up to 4 Tabs at Once):** Capture audio from up to **4 simultaneous browser tabs**, each with its own isolated audio stream, language setting, mute toggle, and subtitle overlay.
-- **Dynamic Live Multi-Tab Monitor:** Starts with 2 side-by-side transcript panels and automatically expands into a **2×2 grid** when a 3rd or 4th tab connects. Drag the horizontal handle underneath to resize panel height (double-click to reset).
-
-### Three-Phase Real-Time Pipeline
-Click any of the three grouped phases in the top **Active Pipeline** bar to open or close its settings drawer inline:
-
-1. **Audio Prep (CPU · 0 MB GPU memory)**
-   - **Speech Denoiser:** Optional neural noise removal (**DPDFNet8** or **DPDFNet4**) that suppresses background music, game audio, and chatter before speech recognition.
-   - **Voice Activity Detection (VAD):** Powered by **FireRedVAD** or **Silero VAD** with tunable sensitivity threshold, pause length for splitting sentences, and maximum chunk length.
-
-2. **Speech Recognition (ASR)**
-   - **Supported Languages:** **Chinese (Mandarin)** with optional tone-marked **Pinyin**, **Russian**, and **Vietnamese**.
-   - **Selective Language Loading:** Disable languages you are not using to unload their models automatically and save memory.
-   - **Instant Live Drafts + High-Accuracy Final ASR:** Stream immediate italic drafts while someone is speaking on CPU, then refine each finished sentence using curated offline models such as **Qwen3-ASR (0.6B / 1.7B)**, **Cohere Transcribe 2.0 Nano**, **Paraformer-ZH**, **GigaAM v3 (Russian)**, **T-one Streaming (Russian)**, and **Zipformer 30M (Vietnamese)**.
-
-3. **Post-Process & Translation**
-   - **Three Translation Modes:**
-     - **Firefox NMT (Offline · CPU · 0 MB GPU memory):** Lightweight downloadable language packs for Chinese, Russian, and Vietnamese for fast, zero-VRAM offline translation.
-     - **Local AI Translator (Offline · GPU or CPU):** Run local translation specialists (**Hy-MT3 1.8B**, **Qwen3-4B**, or **Qwen3.5-9B**) with **Casual Streamer**, **Literal**, or **Custom** translation styles and fast skip-thinking mode.
-     - **Cloud / External API:** Optional presets for **Ollama**, **LM Studio**, **OpenAI**, **Gemini**, **DeepSeek**, and **Groq** with saved API key masking.
-   - **Skip English Speech (Language ID):** Automatically detects spoken English sentences using **Whisper-Tiny LID** (CPU, 0 MB GPU memory) and skips unnecessary translation.
-   - **Speaker Labeling:** Separates and labels speakers locally on CPU (0 MB GPU memory) with **3D-Speaker CAM++** or **ERes2NetV2** — click any speaker badge to rename them for the session, or reset voiceprints anytime.
-   - **Dedicated Custom Glossary Window:** Open **Glossary** from the top bar to search, add, edit, and remove custom streamer names, slang, and game terms. Updates apply on the very next spoken sentence.
-
-### Floating Subtitle Overlays
-- **Desktop Overlay:** Frameless, transparent, always-on-top window with stream selector, **8-way edge and corner resizing**, font size controls (`A-` / `A+`), `Orig` / `Py` toggles, system tray menu, saved position/size, and a global **`Ctrl+Alt+L`** click-through lock hotkey.
-- **In-Browser Chrome Overlay:**
-  - **Click-Through (`Pass`) Mode:** Click buttons, menus, and video players right through the overlay while keeping scroll-wheel history browsing, the drag handle, and toolbar controls accessible on hover with a subtle translucent blur.
-  - **Smooth 8-Way Resizing & Centered Controls:** Resize from any edge or corner with a minimum safe size and centered toolbar buttons that stay put as you resize.
-  - **Inline Live Drafts:** In-progress speech flows directly at the bottom of the subtitle list without layout shifting or flashes, and auto-scroll only pauses when you scroll up yourself.
-  - **Smart English & Browser-Translate Support:** English-only lines collapse to a single clean subtitle line, and original text, Pinyin, and controls are shielded so Chrome's built-in page translation translates only the subtitle line.
-  - **Reconnect-Safe History:** Reconnecting or restarting keeps your existing subtitle history intact without overwriting earlier lines.
-
-### Guided Setup, Hardware Guards, Exports & Updates
-- **Quick Setup & Hardware Checks:** Automatically detects your GPU VRAM and system RAM and rates four 100%-offline starter packs as **Recommended**, **Compatible**, **Tight**, or **Blocked**:
-  - **Fast · Low Latency** (CPU-first, lowest resource use)
-  - **Balanced · GPU** (recommended sweet spot for 6–8+ GB GPUs)
-  - **High Accuracy · CPU** (best offline accuracy with 0 MB GPU memory)
-  - **High Accuracy · GPU** (best overall quality for 10–12+ GB GPUs)
-  - Switching starter packs keeps your Noise Removal, Speaker Labels, and Live Draft toggles just the way you set them.
-- **Built-In Model Manager:** Browse models in pipeline order, grouped by **GPU** vs **CPU**, with release dates, **All / GPU / CPU** filters, **Recommended / Newest first** sorting, live search, an **Installed only** toggle, and one-click download/delete.
-- **Transcript Export:** Export any tab's subtitle history as timestamped **`.SRT`** subtitles or plain **`.TXT`** transcripts.
-- **Built-In Update Checker:** Click the version button in the top bar anytime to check for newer **Standard Edition** releases directly from this repository.
+**[Download Latest Windows Release](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest)** · **[Release Notes (CHANGELOG)](CHANGELOG.md)**
 
 ---
 
-## Quick Start
+## Why MiaoDong LiveSub?
 
-1. **Download & Launch:** Grab the latest Windows executable from [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) and run it (no installer needed).
-2. **Pick Your Languages:** Leave **Chinese** enabled by default or toggle **Russian** / **Vietnamese** as needed.
-3. **Run Quick Setup:** Open **Setup & Models → Quick Setup**, review your hardware rating, choose an offline starter pack (or pick **Firefox NMT** packs in the **Models** tab for zero-VRAM translation), and download any missing items.
-4. **Start Capturing Audio:** Select **All System Audio** or a specific desktop app from the **Desktop Audio** bar — or load the companion Chrome extension from **Setup & Models → Browser Extension** to capture up to 4 browser tabs.
-5. **Turn On Your Overlay:** Click **Desktop Overlay** (use `Ctrl+Alt+L` to lock/unlock click-through) or use the in-browser overlay on any captured Chrome tab.
+- **100% Offline & Private** — Your audio and transcripts stay on your computer. No cloud account required, no usage limits, and no per-minute translation fees.
+- **Runs on Almost Any PC** — Use lightweight zero-GPU-memory offline packs on everyday laptops, or unlock high-accuracy local AI translation on gaming GPUs.
+- **Built for Real Streams & Games** — Strips out background music and game noise, understands casual streamer slang and custom names, and displays tone-marked Pinyin alongside Chinese characters.
+- **Watch Up to 4 Streams at Once** — Follow a main stream, a co-stream, a Discord call, and a browser clip simultaneously with independent subtitle overlays and an auto-expanding 2×2 live monitor.
+- **Portable & Effortless** — Launch a single Windows app, pick a starter pack tailored to your hardware, and start seeing live subtitles in minutes — no Python or complex runtime installs.
+
+---
+
+## How It Works
+
+MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline — click any stage inside the app to customize it on the fly:
+
+```text
+  [ 1. Audio Prep ]  →  [ 2. Live Speech Recognition ]  →  [ 3. Smart Translation & Polish ]
+```
+
+1. **Audio Prep** — Cleans up incoming audio by reducing background music, game effects, and chatter, then detects exactly when someone starts and stops speaking so subtitles split naturally at pauses.
+2. **Live Speech Recognition** — Shows instant draft words as someone talks and refines each completed sentence for accuracy. Supports **Chinese** (with optional **Pinyin**), **Russian**, and **Vietnamese**, loading only the languages you enable to save memory.
+3. **Smart Translation & Polish** — Turns recognized speech into natural English subtitles with three flexible options:
+   - **Lightweight Offline Language Packs (CPU · 0 GPU memory):** Ultra-fast downloads for instant everyday translation on any PC.
+   - **Local AI Translation (GPU or CPU):** Richer, context-aware translations tuned for casual streamer banter, literal accuracy, or your own custom style.
+   - **Optional Cloud / External API:** Connect your own local or cloud provider anytime if you prefer.
+
+   Built-in **speaker labeling** distinguishes voices (click any label to rename them), **English speech detection** skips translating lines already spoken in English, and a **Custom Glossary** keeps streamer nicknames, memes, and game terminology accurate.
+
+---
+
+## Designed for Real Viewing & Gaming
+
+### Capture Anything You Hear
+- **All System Audio:** Subtitle everything playing through Windows with zero screen-share popups.
+- **Single App Isolation:** Focus on one specific desktop app so notifications, music, or background calls never clutter your captions.
+- **Up to 4 Browser Tabs Simultaneously:** Pair with the companion Chrome extension to capture up to four tabs at once — each with its own language, mute control, and overlay.
+
+### Two Clean, Floating Subtitle Overlays
+- **Desktop Overlay:** A sleek, transparent, always-on-top window that sits cleanly over full-screen games, videos, and streams. Resize from any edge or corner, adjust text size, toggle original text or Pinyin, control everything from the system tray, and lock click-through instantly with **`Ctrl+Alt+L`**.
+- **In-Browser Chrome Overlay:** Smooth inline subtitles right inside your video tab with **click-through (`Pass`) mode** — click video controls underneath while still scrolling subtitle history and revealing the translucent hover toolbar when you need it. History survives reconnects, English-only lines stay clutter-free on a single line, and optional browser page translation leaves original text and Pinyin untouched.
+
+### Live Multi-Tab Monitor & Transcript Export
+- Monitor streams side by side in a resizable panel grid that automatically expands from **2 panels to a 2×2 layout** as more tabs connect.
+- Save any session anytime as timestamped **`.SRT`** subtitles or clean **`.TXT`** transcripts.
+
+---
+
+## Get Started in Minutes
+
+1. **Download & Launch** — Grab the latest executable from [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) and open it directly (no installer required).
+2. **Choose Your Languages** — Keep **Chinese** active or toggle **Russian** and **Vietnamese** in one click.
+3. **Pick a Hardware-Matched Pack** — Open **Setup & Models → Quick Setup**. MiaoDong automatically checks your GPU and system memory and recommends the best offline starter pack — from **Fast · Low Latency** (zero GPU memory) to **Balanced GPU** and **High Accuracy** modes — with one-click downloads in the built-in Model Manager.
+4. **Capture & Watch** — Start capturing **All System Audio**, a single desktop app, or up to 4 Chrome tabs, then turn on your floating overlay and enjoy live subtitles.
 
 ---
 
 ## System Requirements
 
-- **OS:** Windows 10 / 11 (64-bit)
-- **CPU-Only / Firefox NMT Mode:** Modern multi-core CPU, **8 GB+ RAM** recommended, **0 MB GPU VRAM** required
-- **Balanced GPU Mode:** **6–8+ GB VRAM** GPU, **12 GB+ RAM** recommended
-- **High Accuracy GPU Mode:** **10–12+ GB VRAM** GPU, **16 GB+ RAM** recommended
-- **Disk Space:** Varies by selected models (~50–150 MB for Firefox NMT language packs + CPU speech models; ~2–9 GB for optional GPU models)
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **Zero-GPU / Everyday PC:** Modern multi-core CPU · **8 GB+ RAM** recommended · **0 MB GPU memory** needed
+- **Balanced GPU Experience:** **6–8+ GB VRAM** GPU · **12 GB+ RAM** recommended
+- **High-Accuracy GPU Experience:** **10–12+ GB VRAM** GPU · **16 GB+ RAM** recommended
+- **Updates:** Click the version button in the top bar anytime to check automatically for new Standard Edition releases from this repository.
