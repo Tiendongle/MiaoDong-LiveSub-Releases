@@ -2,6 +2,13 @@
 
 Welcome to **MiaoDong LiveSub** (秒懂) by Dark_GaGaGa 🦆! Here is what is new in each update, written in plain English.
 
+## Version 0.6.1 — December 30, 2026
+
+### Automatic Updates & Fixes
+- **Automatic Standard Update Feed:** The built-in **Updates** button now connects directly to the official MiaoDong LiveSub release feed so you are notified automatically when a new Standard version is available.
+- **Firefox Offline NMT Fixes:** Fixed a stale *"runtime not installed yet"* message that could stay visible after downloading a language pack — packs now activate right after download without needing a restart.
+- **Translator Toggle Fix:** Fixed clicking the Translator status pill when switching between offline and cloud translation modes.
+
 ## Version 0.6.0 — December 30, 2026
 
 ### Offline Language-Pack Translation (Firefox NMT)
