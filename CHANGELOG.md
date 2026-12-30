@@ -2,6 +2,13 @@
 
 Welcome to **MiaoDong LiveSub** (秒懂) by Dark_GaGaGa 🦆! Here is what is new in each update, written in plain English.
 
+## Version 0.6.2 — December 30, 2026
+
+### Translation Pacing, Overflow Fallback & Setup Polish
+- **Smarter Translation Pacing & Tight-VRAM Protection:** Local GPU translation now checks free graphics memory before starting, adapts automatically when memory is tight to avoid slowdown, paces multi-tab requests, and combines short back-to-back speech fragments during fast bursts so subtitles stay caught up.
+- **Automatic Firefox NMT Overflow Fallback & Tagging:** Toggle **NMT Overflow** in the Translator panel to automatically route backlog sentences to lightweight Firefox Offline NMT (CPU, 0 VRAM) whenever local GPU translation falls behind. Any overflow-translated line is clearly tagged with a **Firefox NMT** badge in the Dashboard, Desktop Overlay, and Chrome Extension.
+- **One-Click Preset Downloads & Setup Checklist:** Choosing a preset that needs missing models now offers a one-click **"Download Missing Files?"** prompt with total download size, and Quick Setup now includes Firefox NMT language packs for your enabled languages.
+
 ## Version 0.6.1 — December 30, 2026
 
 ### Automatic Updates & Fixes
