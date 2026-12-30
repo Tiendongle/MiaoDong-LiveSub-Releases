@@ -1,4 +1,6 @@
-﻿# MiaoDong LiveSub (秒懂) — by Dark_GaGaGa 🦆
+# MiaoDong LiveSub (秒懂) — by Dark_GaGaGa 🦆
+
+**English** · [简体中文](README.zh-CN.md)
 
 **Understand any livestream, video, game, or voice call the moment it is spoken.**
 
