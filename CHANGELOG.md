@@ -2,6 +2,14 @@
 
 Welcome to **MiaoDong LiveSub** (秒懂) by Dark_GaGaGa 🦆! Here is what is new in each update, written in plain English.
 
+## Version 0.7.0 — December 30, 2026
+
+### Portable One-Click Auto-Updates & Complete Portable Package
+- **One-Click In-App Self-Updater:** Click the version button in the top bar to open the new **Application Updates** window, read release notes, download updates with a live progress bar, verify file integrity automatically (SHA-256), and click **Restart & Install** to update and relaunch automatically. Your settings, custom glossary, and downloaded models remain untouched.
+- **Complete Portable Package (App + Interface + Chrome Extension):** Releases now ship as a single self-contained portable `.zip` containing the app, dashboard/overlay interface, and companion Chrome extension — unzip anywhere and run with no Windows installer required.
+- **Safer Portable Upgrades:** Improved portable folder detection when launched from shortcuts, plus automatic backup and rollback if an update swap is ever interrupted. *(Upgrading from v0.6.2 or earlier requires downloading the v0.7.0 portable zip once; future releases update automatically inside the app.)*
+- **Fixed Qwen3 Translation Output:** Fixed an issue where Qwen3 translation models could occasionally leak internal reasoning text into live subtitles.
+
 ## Version 0.6.2 — December 30, 2026
 
 ### Translation Pacing, Overflow Fallback & Setup Polish
