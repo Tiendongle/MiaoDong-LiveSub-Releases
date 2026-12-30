@@ -18,14 +18,14 @@
 - **Runs on Almost Any PC** — Use lightweight zero-GPU-memory offline packs on everyday laptops, or unlock high-accuracy local AI translation on gaming GPUs.
 - **Built for Real Streams & Games** — Reduces background music and game noise, understands casual streamer slang and custom names, and displays tone-marked Pinyin alongside Chinese characters.
 - **Watch Up to 4 Streams at Once** — Follow a main stream, a co-stream, a voice call, and a browser clip simultaneously with independent overlays and an auto-expanding 2×2 live monitor.
-- **Portable & Effortless** — Launch a single Windows app, pick a starter pack tailored to your hardware, and start seeing live subtitles in minutes — no Python or complex runtime installs.
+- **Portable & Auto-Updating** — Unzip one self-contained portable `.zip` (app, interface, and companion Chrome extension — no installer needed), pick a starter pack tailored to your hardware, and update automatically in one click inside the app.
 
 *中文简介*
 - **100% 本地离线与隐私保护** — 所有音频和字幕记录都只留在你的电脑里，无需登录云端账号、没有时长限制、没有按分钟计费的翻译开销。
 - **几乎适配所有电脑** — 普通轻薄本可使用超轻量的零显存离线语言包；独显游戏本或台式机可解锁更高精度的本地 AI 翻译。
 - **专为真实直播与游戏场景打造** — 自动削弱背景音乐与游戏音效，精准理解主播口语、网络梗与自定义术语，并支持在中文旁同步显示带声调拼音。
 - **同时观看最多 4 个音频源** — 可同时捕捉主直播间、联机直播、语音通话和网页视频，拥有独立字幕悬浮窗与自动扩展的 2×2 实时监控面板。
-- **便携即用，省心省力** — 打开单个 Windows 程序，选择匹配硬件的预设包即可快速开启实时字幕，无需安装 Python 或复杂运行环境。
+- **便携即用，一键更新** — 解压单个便携 `.zip` 压缩包即可运行（内含主程序、界面与 Chrome 扩展，免安装），选择匹配硬件的预设包快速开启实时字幕，并可在软件内一键自动更新。
 
 ---
 
@@ -41,7 +41,7 @@ MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline —
 2. **Live Speech Recognition** — Shows instant draft words as someone talks and refines each completed sentence for accuracy. Supports **Chinese** (with optional **Pinyin**), **Russian**, and **Vietnamese**, loading only the languages you enable to save memory.
 3. **Smart Translation & Polish** — Turns recognized speech into natural English subtitles with three flexible options:
    - **Lightweight Offline Language Packs (CPU · 0 GPU memory):** Compact downloads for instant everyday translation on any PC.
-   - **Local AI Translation (GPU or CPU):** Richer, context-aware translations tuned for casual streamer banter, literal accuracy, or your own custom style.
+   - **Local AI Translation (GPU or CPU):** Richer, context-aware translations tuned for casual streamer banter, literal accuracy, or your own custom style — with automatic tight-VRAM pacing and optional **NMT Overflow** fallback (routes backlog lines to zero-VRAM Firefox NMT with a clear badge when GPU memory is busy).
    - **Optional Cloud / External API:** Connect your own local or cloud provider anytime if you prefer.
 
    Also includes **speaker labeling** (click to rename), **English speech detection** (skips already-English lines), and a **Custom Glossary** for streamer names, memes, and game terminology.
@@ -58,7 +58,7 @@ MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline —
 2. **实时语音识别** — 说话瞬间即显示实时草稿文字，并在整句说完后自动精修定稿。支持 **中文**（可选 **拼音**）、**俄语** 与 **越南语**，仅加载已启用的语言以节省内存。
 3. **智能翻译与润色** — 将识别到的语音翻译成自然流畅的英文字幕，提供三种灵活模式：
    - **轻量离线语言包（CPU · 0 显存占用）：** 下载体积小、响应极快，任何电脑都能流畅离线翻译。
-   - **本地 AI 翻译（GPU 或 CPU）：** 更注重上下文语境，支持 **轻松主播**、**直译** 与 **自定义风格**，贴合真实直播口语。
+   - **本地 AI 翻译（GPU 或 CPU）：** 更注重上下文语境，支持 **轻松主播**、**直译** 与 **自定义风格**，贴合真实直播口语；并支持显存紧张时自动节流与可选 **NMT Overflow** 溢出回退（积压句子自动交给零显存 Firefox NMT 处理并标注来源徽章）。
    - **可选云端 / 外部 API：** 也可随时接入你自己的本地或云端接口。
 
    同时内置 **说话人区分**（点击标签即可重命名）、**英文语音自动跳过翻译**，以及 **自定义术语表**，确保主播昵称、热梗与游戏术语翻译准确。
@@ -82,13 +82,13 @@ MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline —
 
 ## Get Started in Minutes / 几分钟快速上手
 
-1. **Download & Launch** — Grab the latest executable from [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) and run it directly (no installer needed).
+1. **Download, Unzip & Launch** — Grab the latest portable `.zip` from [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest), extract it to any folder, and run `MiaoDong-LiveSub-Standard.exe` (no installer needed; the `extension` folder for Chrome tab capture is included right inside). *(Upgrading from v0.6.2 or earlier? Download the v0.7.0 portable `.zip` once — future releases update automatically inside the app.)*
 2. **Choose Your Languages** — Keep **Chinese** active or toggle **Russian** and **Vietnamese** in one click.
 3. **Pick a Hardware-Matched Pack** — Open **Setup & Models → Quick Setup**. MiaoDong automatically checks your GPU and system memory and recommends the best offline starter pack — from **Fast · Low Latency** (zero GPU memory) to **Balanced GPU** and **High Accuracy** modes.
 4. **Capture & Watch** — Start capturing system audio, a single app, or up to 4 Chrome tabs, then turn on your floating overlay.
 
 *中文步骤*
-1. **下载并启动** — 前往 [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) 下载最新版本直接运行（免安装）。
+1. **下载、解压并启动** — 前往 [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) 下载最新便携 `.zip` 包，解压到任意文件夹后运行 `MiaoDong-LiveSub-Standard.exe`（免安装，Chrome 扩展 `extension` 文件夹已随包附带）。*（如从 v0.6.2 或更早版本升级，请手动下载一次 v0.7.0 便携包，后续版本即可在软件内一键自动更新。）*
 2. **选择语言** — 默认启用 **中文**，可按需一键开启 **俄语** 或 **越南语**。
 3. **选择匹配硬件的预设包** — 打开 **Setup & Models → Quick Setup**，软件会自动检测显存与内存并推荐最合适的离线预设包（从零显存 **极速低延迟** 到 **均衡 GPU** 与 **高精度** 模式）。
 4. **开始捕捉与观看** — 开启全系统音频、单个应用或最多 4 个 Chrome 标签页捕捉，再打开悬浮窗即可享受实时字幕。
@@ -101,11 +101,11 @@ MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline —
 - **Zero-GPU / Everyday PC:** Modern multi-core CPU · **8 GB+ RAM** · **0 MB GPU memory** needed
 - **Balanced GPU Experience:** **6–8+ GB VRAM** GPU · **12 GB+ RAM** recommended
 - **High-Accuracy GPU Experience:** **10–12+ GB VRAM** GPU · **16 GB+ RAM** recommended
-- **Updates:** Click the version button in the top bar anytime to check automatically for new Standard Edition releases.
+- **Updates:** Click the version button in the top bar anytime to open **Application Updates**, review release notes, download with SHA-256 verification, and **Restart & Install** automatically while preserving your settings, glossary, and downloaded models.
 
 *中文要求*
 - **操作系统：** Windows 10 或 Windows 11（64 位）
 - **零显存 / 日常电脑：** 现代多核 CPU · 建议 **8 GB+ 内存** · **0 MB 显存** 即可运行
 - **均衡 GPU 体验：** **6–8+ GB 显存** 显卡 · 建议 **12 GB+ 内存**
 - **高精度 GPU 体验：** **10–12+ GB 显存** 显卡 · 建议 **16 GB+ 内存**
-- **软件更新：** 点击软件顶栏版本号按钮，即可自动检测本仓库发布的最新 **Standard Edition** 更新。
+- **软件更新：** 点击软件顶栏版本号按钮即可打开 **Application Updates**，查看更新说明、自动校验 SHA-256 并一键 **Restart & Install** 重启升级，全程保留你的设置、术语表与已下载模型。
