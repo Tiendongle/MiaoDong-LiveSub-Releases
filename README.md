@@ -1,3 +1,13 @@
+# MiaoDong LiveSub (秒懂字幕) — Moved / 已迁移
+
+> **Official releases have moved to [`Dark-Gagaga/MiaoDong-LiveSub`](https://github.com/Dark-Gagaga/MiaoDong-LiveSub).**
+> Please download the latest version and future updates from **[Dark-Gagaga/MiaoDong-LiveSub/releases/latest](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/releases/latest)**. This repository is archived for transition only.
+>
+> **官方发布地址已迁移至 [`Dark-Gagaga/MiaoDong-LiveSub`](https://github.com/Dark-Gagaga/MiaoDong-LiveSub)。**
+> 请前往 **[Dark-Gagaga/MiaoDong-LiveSub/releases/latest](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/releases/latest)** 获取最新版本与后续自动更新，本仓库仅作过渡保留。
+
+---
+
 # MiaoDong LiveSub (秒懂字幕) — by Dark_GaGaGa 🦆
 
 **Understand any livestream, video, game, or voice call the moment it is spoken.**
@@ -8,7 +18,7 @@
 
 **秒懂字幕（MiaoDong LiveSub）** 是一款轻量、高速的 Windows 桌面实时字幕与翻译工具，可将 **中文**、**俄语**、**越南语** 实时转写并翻译为清晰易读的 **英文字幕** —— **100% 本地离线运行**，无需订阅、无需支付 API 费用，也无需繁琐配置。
 
-**[Download Latest Windows Release · 下载最新版本](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest)** · **[Release Notes · 更新日志](CHANGELOG.md)**
+**[Download Latest Windows Release · 下载最新版本](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/releases/latest)** · **[Release Notes · 更新日志](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/blob/main/CHANGELOG.md)**
 
 ---
 
@@ -82,13 +92,13 @@ MiaoDong LiveSub processes live audio through a smooth, three-stage pipeline —
 
 ## Get Started in Minutes / 几分钟快速上手
 
-1. **Download, Unzip & Launch** — Grab the latest portable `.zip` from [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest), extract it to any folder, and run `MiaoDong-LiveSub-Standard.exe` (no installer needed; the `extension` folder for Chrome tab capture is included right inside). *(Upgrading from v0.6.2 or earlier? Download the v0.7.0 portable `.zip` once — future releases update automatically inside the app.)*
+1. **Download, Unzip & Launch** — Grab the latest portable `.zip` from [Releases](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/releases/latest), extract it to any folder, and run `MiaoDong-LiveSub-Standard.exe` (no installer needed; the `extension` folder for Chrome tab capture is included right inside). *(Upgrading from v0.6.2 or earlier? Download the v0.7.0 portable `.zip` once — future releases update automatically inside the app.)*
 2. **Choose Your Languages** — Keep **Chinese** active or toggle **Russian** and **Vietnamese** in one click.
 3. **Pick a Hardware-Matched Pack** — Open **Setup & Models → Quick Setup**. MiaoDong automatically checks your GPU and system memory and recommends the best offline starter pack — from **Fast · Low Latency** (zero GPU memory) to **Balanced GPU** and **High Accuracy** modes.
 4. **Capture & Watch** — Start capturing system audio, a single app, or up to 4 Chrome tabs, then turn on your floating overlay.
 
 *中文步骤*
-1. **下载、解压并启动** — 前往 [Releases](https://github.com/Tiendongle/MiaoDong-LiveSub-Releases/releases/latest) 下载最新便携 `.zip` 包，解压到任意文件夹后运行 `MiaoDong-LiveSub-Standard.exe`（免安装，Chrome 扩展 `extension` 文件夹已随包附带）。*（如从 v0.6.2 或更早版本升级，请手动下载一次 v0.7.0 便携包，后续版本即可在软件内一键自动更新。）*
+1. **下载、解压并启动** — 前往 [Releases](https://github.com/Dark-Gagaga/MiaoDong-LiveSub/releases/latest) 下载最新便携 `.zip` 包，解压到任意文件夹后运行 `MiaoDong-LiveSub-Standard.exe`（免安装，Chrome 扩展 `extension` 文件夹已随包附带）。*（如从 v0.6.2 或更早版本升级，请手动下载一次 v0.7.0 便携包，后续版本即可在软件内一键自动更新。）*
 2. **选择语言** — 默认启用 **中文**，可按需一键开启 **俄语** 或 **越南语**。
 3. **选择匹配硬件的预设包** — 打开 **Setup & Models → Quick Setup**，软件会自动检测显存与内存并推荐最合适的离线预设包（从零显存 **极速低延迟** 到 **均衡 GPU** 与 **高精度** 模式）。
 4. **开始捕捉与观看** — 开启全系统音频、单个应用或最多 4 个 Chrome 标签页捕捉，再打开悬浮窗即可享受实时字幕。
